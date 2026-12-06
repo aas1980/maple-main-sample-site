@@ -1,5 +1,20 @@
 # Sample local service site: Maple & Main Lawn Care
 
+**Live demo:** <https://maple-main-sample.netlify.app>
+
+A demo website for a fictional lawn care company, and the template Sunflower Web Co.
+(<https://sunflowerwebco.com>) uses for real clients. Mobile first, with a tap-to-call bar,
+before/after sliders and a quote form.
+
+**How it was built:** Adam Spence set the brief and reviewed every version. The code was
+written by AI coding agents (Claude Code) that he directs. An automated check script tests it at
+seven screen sizes (contrast measured on the real photo pixels, keyboard focus, the call bar,
+the form, page weight) before each deploy.
+
+---
+
+## Notes
+
 A one-page website for a **fictional** lawn care company in Lenexa, KS.
 It is Adam's demo for prospects and the starting template for real
 clients (cleaners, handymen, lawn care, auto repair).
