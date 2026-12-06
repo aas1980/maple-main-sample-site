@@ -1,0 +1,24 @@
+# Netlify local state
+.netlify/
+
+# Check-script screenshots
+screenshots/
+
+# Full-size Unsplash originals (one shows a real house number)
+originals/
+
+# Deploy zip (duplicate of site/)
+*.zip
+
+# Secrets and local overrides, should they ever appear
+.env
+.env.*
+
+# Tooling and OS noise
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

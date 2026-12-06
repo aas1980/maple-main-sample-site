@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- Source for site/og-image.jpg (the picture shown when the site link is shared).
+     Edit the name, tagline, phone and photo, then run: node tools/make-share-assets.mjs
+     For a real client, delete the "Sample website" tag. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Share image source</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..600;1,9..144,500&amp;family=Inter:wght@400..700&amp;display=swap">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; font-family: Inter, system-ui, sans-serif; color: #fff; background: #11301f; }
+  .photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 55%; }
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgb(17 48 31 / 0.95) 0, rgb(17 48 31 / 0.9) 600px, rgb(17 48 31 / 0.4) 900px, rgb(17 48 31 / 0.1) 100%); }
+  .wrap { position: absolute; left: 72px; top: 64px; bottom: 64px; width: 620px; display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; gap: 18px; font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 34px; }
+  .brand svg { width: 64px; height: 64px; }
+  .brand small { display: block; margin-top: 6px; font-family: Inter, sans-serif; font-weight: 500; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: #b8c7bd; }
+  h1 { margin: auto 0 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 92px; line-height: 1; letter-spacing: -0.025em; }
+  h1 em { color: #d9b25c; }
+  p { margin: 22px 0 0; font-size: 26px; color: #eef2ee; }
+  p b { color: #d9b25c; font-weight: 600; }
+  .demo { position: absolute; right: 48px; top: 48px; font-size: 18px; font-weight: 600; background: #f3e9cc; color: #5a3d06; padding: 8px 16px; border-radius: 8px; }
+</style>
+</head>
+<body>
+  <img class="photo" src="../site/images/hero-wide-1280.jpg" alt="">
+  <div class="shade"></div>
+  <div class="demo">Sample website &mdash; fictional business</div>
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="0.5" y="0.5" width="39" height="39" rx="9" fill="#11301f" stroke="#d9b25c" stroke-opacity="0.35"/><path d="M20 8.5c-5.2 4.2-8 8.6-8 12.8a8 8 0 0 0 16 0c0-4.2-2.8-8.6-8-12.8Z" fill="none" stroke="#d9b25c" stroke-width="2"/><path d="M20 14v17M20 22.5l-3.5-2.5M20 26.5l3.5-2.5" stroke="#d9b25c" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <span>Maple &amp; Main<small>Lawn Care &middot; Lenexa, KS</small></span>
+    </div>
+    <h1>Your lawn, <em>handled.</em></h1>
+    <p>Mowing, cleanups &amp; aeration &middot; <b>(913) 555-0142</b></p>
+  </div>
+</body>
+</html>

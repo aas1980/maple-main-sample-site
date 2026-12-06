@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- REBRAND: title, description and social tags.
+       SET AT DEPLOY: canonical, og:url, og:image and the JSON-LD block point at the live demo,
+       https://maple-main-sample.netlify.app/ (set 2026-12-01). For a client site, swap in its own address.
+       Link previews (iMessage, WhatsApp, Facebook) only show the image once this is a real, absolute URL. -->
+  <title>Maple &amp; Main Lawn Care | Lawn Mowing &amp; Yard Cleanup in Lenexa, KS</title>
+  <meta name="description" content="Friendly, reliable lawn mowing, spring and fall cleanups, aeration and leaf removal in Lenexa, Overland Park, Olathe and Shawnee, KS. Call (913) 555-0142 for a free quote.">
+  <!-- DEMO ONLY: keeps this fictional business out of search results. Delete for a real client. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://maple-main-sample.netlify.app/">
+  <meta name="theme-color" content="#11301f">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Maple &amp; Main Lawn Care">
+  <meta property="og:title" content="Maple &amp; Main Lawn Care | Lenexa, KS">
+  <meta property="og:description" content="Lawn mowing, yard cleanups, aeration and leaf removal across Lenexa, Overland Park, Olathe and Shawnee. Free quotes.">
+  <meta property="og:url" content="https://maple-main-sample.netlify.app/">
+  <meta property="og:image" content="https://maple-main-sample.netlify.app/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Maple &amp; Main Lawn Care: a grey house behind a striped lawn, with the headline Your lawn, handled. and the phone number (913) 555-0142">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Hero photo: start downloading it right away (one of the two crops, by screen width) -->
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width: 699.98px)"
+        imagesrcset="images/hero-phone-600.webp 600w, images/hero-phone-900.webp 900w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width: 700px)"
+        imagesrcset="images/hero-wide-1280.webp 1280w, images/hero-wide-1920.webp 1920w" imagesizes="100vw">
+
+  <!-- REBRAND: fonts (free, Google Fonts). Change together with --font-display / --font-body in css/styles.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..600;1,9..144,500&amp;family=Inter:wght@400..700&amp;display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- REBRAND: structured data for Google (fictional demo values) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://maple-main-sample.netlify.app/#business",
+    "name": "Maple & Main Lawn Care",
+    "description": "Sample website for a fictional lawn care and yard cleanup company in Lenexa, Kansas.",
+    "url": "https://maple-main-sample.netlify.app/",
+    "telephone": "+1-913-555-0142",
+    "email": "hello@example.com",
+    "image": "https://maple-main-sample.netlify.app/og-image.jpg",
+    "logo": "https://maple-main-sample.netlify.app/apple-touch-icon.png",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lenexa",
+      "addressRegion": "KS",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Lenexa, KS" },
+      { "@type": "City", "name": "Overland Park, KS" },
+      { "@type": "City", "name": "Olathe, KS" },
+      { "@type": "City", "name": "Shawnee, KS" }
+    ],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "14:00" }
+    ],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Weekly lawn mowing" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Spring and fall yard cleanup" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Core aeration and overseeding" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Leaf removal" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hedge and shrub trimming" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mulch and flower bed refresh" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Icon sprite: every small icon on the page is a <use> of one of these (24px grid, 1.75 stroke) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.1 1.5 1.5 0 0 1 5 3.5Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.8 2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4-4.9-4.4 6.5-.7Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><circle cx="12" cy="9.8" r="2.3" fill="none" stroke="currentColor" stroke-width="1.75"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="m4 6.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrows" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.3l1.5-2h5.4l1.5 2h2.3A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="12.8" r="3.3" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#11301f"/><path d="M20 8.5c-5.2 4.2-8 8.6-8 12.8a8 8 0 0 0 16 0c0-4.2-2.8-8.6-8-12.8Z" fill="none" stroke="#d9b25c" stroke-width="2"/><path d="M20 14v17M20 22.5l-3.5-2.5M20 26.5l3.5-2.5" stroke="#d9b25c" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- DEMO ONLY: delete this banner for a real client -->
+  <aside class="demo-banner" aria-label="Demo notice">
+    <p>Sample website &mdash; fictional business. Built by Adam.</p>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <svg aria-hidden="true" focusable="false"><use href="#i-logo"/></svg>
+        <span>Maple &amp; Main<small>Lawn Care &middot; Lenexa, KS</small></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+        Menu
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#work">Our work</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#area">Service area</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--dark header-call" href="tel:+19135550142">
+        <svg aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+        (913) 555-0142
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero on-dark" id="top" aria-labelledby="hero-title">
+      <!-- REBRAND: hero photo. Two crops: a closer one for phones, wide from 700px up (tools/make-images.mjs). Keep the preload links in <head> in step. -->
+      <picture class="hero-media">
+        <source media="(min-width: 700px)" type="image/webp" srcset="images/hero-wide-1280.webp 1280w, images/hero-wide-1920.webp 1920w" sizes="100vw">
+        <source media="(min-width: 700px)" srcset="images/hero-wide-1280.jpg 1280w, images/hero-wide-1920.jpg 1920w" sizes="100vw">
+        <source type="image/webp" srcset="images/hero-phone-600.webp 600w, images/hero-phone-900.webp 900w" sizes="100vw">
+        <img src="images/hero-phone-900.jpg" srcset="images/hero-phone-600.jpg 600w, images/hero-phone-900.jpg 900w" sizes="100vw"
+             width="900" height="750" fetchpriority="high" decoding="async"
+             alt="A grey two-storey home behind a freshly mowed, striped front lawn">
+      </picture>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker">Lawn care in Lenexa, Overland Park, Olathe &amp; Shawnee</p>
+          <h1 id="hero-title">Your lawn, <em>handled.</em></h1>
+          <p class="lead">Weekly mowing, seasonal cleanups and aeration from a local, owner-run crew. We show up when we say we will, so your weekends are yours again.</p>
+          <div class="hero-ctas">
+            <a class="btn btn--primary btn--lg" href="tel:+19135550142">
+              <svg aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+              Call for a free quote
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#quote">Request a quote online</a>
+          </div>
+          <ul class="trust-strip">
+            <li><svg class="star" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>4.9 rating <small>(sample)</small></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-shield"/></svg>Licensed &amp; insured</li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Free quotes in 24h</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats" aria-label="At a glance">
+      <div class="container">
+        <ul class="stats-grid">
+          <li><span class="stat-num">1,200+</span><span class="stat-label">Lawns cared for each season</span></li>
+          <li><span class="stat-num">24h</span><span class="stat-label">Free quote turnaround</span></li>
+          <li><span class="stat-num">4.9</span><span class="stat-label">Average rating</span></li>
+          <li><span class="stat-num">7 yrs</span><span class="stat-label">Serving Johnson County</span></li>
+        </ul>
+        <p class="stats-note">Sample figures for this demo site.</p>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Services &amp; prices</p>
+          <h2 id="services-title">Everything your yard needs, all season.</h2>
+          <p class="lead">Clear, upfront pricing. Every quote is free and based on your actual yard, never a guess.</p>
+        </div>
+
+        <!-- REBRAND: service photos are 16:9 (tools/make-images.mjs). Swap for the client's own job photos when they have them. -->
+        <div class="grid grid--3 reveal-group">
+          <article class="card service-card reveal">
+            <div class="photo-slot" style="--ratio: 16 / 9">
+              <picture>
+                <source type="image/webp" srcset="images/svc-mowing-480.webp 480w, images/svc-mowing-800.webp 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)">
+                <img src="images/svc-mowing-800.jpg" srcset="images/svc-mowing-480.jpg 480w, images/svc-mowing-800.jpg 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)"
+                     width="800" height="450" loading="lazy" decoding="async" alt="Two lawn care workers mowing and edging a front lawn">
+              </picture>
+            </div>
+            <div class="service-body">
+              <h3>Weekly &amp; bi-weekly mowing</h3>
+              <p>Mow, edge, trim and blow off every walk and drive. Same crew, same day each week.</p>
+              <p class="price">From <strong>$35</strong> / visit</p>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="photo-slot" style="--ratio: 16 / 9">
+              <picture>
+                <source type="image/webp" srcset="images/svc-cleanup-480.webp 480w, images/svc-cleanup-800.webp 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)">
+                <img src="images/svc-cleanup-800.jpg" srcset="images/svc-cleanup-480.jpg 480w, images/svc-cleanup-800.jpg 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)"
+                     width="800" height="450" loading="lazy" decoding="async" alt="A leaf rake gathering a pile of autumn leaves on a lawn">
+              </picture>
+            </div>
+            <div class="service-body">
+              <h3>Spring &amp; fall cleanup</h3>
+              <p>Beds cleared, branches hauled, edges reset and the first or last cut of the year.</p>
+              <p class="price">From <strong>$149</strong></p>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="photo-slot" style="--ratio: 16 / 9">
+              <picture>
+                <source type="image/webp" srcset="images/svc-aeration-480.webp 480w, images/svc-aeration-800.webp 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)">
+                <img src="images/svc-aeration-800.jpg" srcset="images/svc-aeration-480.jpg 480w, images/svc-aeration-800.jpg 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)"
+                     width="800" height="450" loading="lazy" decoding="async" alt="Close-up of thick, healthy green grass">
+              </picture>
+            </div>
+            <div class="service-body">
+              <h3>Core aeration &amp; overseeding</h3>
+              <p>The best thing you can do for Kansas clay soil. Thicker, greener turf by next spring.</p>
+              <p class="price">From <strong>$129</strong></p>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="photo-slot" style="--ratio: 16 / 9">
+              <picture>
+                <source type="image/webp" srcset="images/svc-leaves-480.webp 480w, images/svc-leaves-800.webp 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)">
+                <img src="images/svc-leaves-800.jpg" srcset="images/svc-leaves-480.jpg 480w, images/svc-leaves-800.jpg 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)"
+                     width="800" height="450" loading="lazy" decoding="async" alt="A worker clearing fallen leaves from a yard with a backpack blower">
+              </picture>
+            </div>
+            <div class="service-body">
+              <h3>Leaf removal</h3>
+              <p>One-time or recurring pickups through the fall. We haul everything away.</p>
+              <p class="price">From <strong>$99</strong></p>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="photo-slot" style="--ratio: 16 / 9">
+              <picture>
+                <source type="image/webp" srcset="images/svc-hedge-480.webp 480w, images/svc-hedge-800.webp 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)">
+                <img src="images/svc-hedge-800.jpg" srcset="images/svc-hedge-480.jpg 480w, images/svc-hedge-800.jpg 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)"
+                     width="800" height="450" loading="lazy" decoding="async" alt="A hedge trimmer shaping a rounded evergreen shrub">
+              </picture>
+            </div>
+            <div class="service-body">
+              <h3>Hedge &amp; shrub trimming</h3>
+              <p>Clean, natural shapes for hedges, shrubs and small ornamental trees.</p>
+              <p class="price">From <strong>$79</strong></p>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="photo-slot" style="--ratio: 16 / 9">
+              <picture>
+                <source type="image/webp" srcset="images/svc-mulch-480.webp 480w, images/svc-mulch-800.webp 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)">
+                <img src="images/svc-mulch-800.jpg" srcset="images/svc-mulch-480.jpg 480w, images/svc-mulch-800.jpg 800w" sizes="(min-width: 1180px) 360px, (min-width: 1000px) 30vw, (min-width: 640px) 46vw, calc(100vw - 32px)"
+                     width="800" height="450" loading="lazy" decoding="async" alt="Fresh wood mulch and white stone in a garden bed">
+              </picture>
+            </div>
+            <div class="service-body">
+              <h3>Mulch &amp; bed refresh</h3>
+              <p>Weeding, crisp bed edges and fresh mulch for instant curb appeal.</p>
+              <p class="price">From <strong>$189</strong></p>
+            </div>
+          </article>
+        </div>
+        <p class="fine-print">Example starting prices for a typical quarter-acre lot. Your quote depends on yard size and condition. Photos are stock images for this demo.</p>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section section--dark on-dark" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Three steps to a yard you love.</h2>
+        </div>
+        <ol class="steps reveal-group">
+          <li class="step reveal">
+            <h3>Call or send a request</h3>
+            <p>Tell us what you need. It takes about two minutes, by phone or with the form below.</p>
+          </li>
+          <li class="step reveal">
+            <h3>Get a free, fixed quote</h3>
+            <p>We look at your yard (no need to be home) and send a clear price within one business day.</p>
+          </li>
+          <li class="step reveal">
+            <h3>Enjoy your weekends</h3>
+            <p>We show up on schedule, text you when we are done, and you pay online. Simple.</p>
+          </li>
+        </ol>
+        <div class="how-cta reveal">
+          <a class="btn btn--primary" href="tel:+19135550142"><svg aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call (913) 555-0142</a>
+          <p>Most quotes go out the same day.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BEFORE / AFTER ================= -->
+    <section class="section section--white" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Our work</p>
+          <h2 id="work-title">See the difference.</h2>
+          <p class="lead">Before-and-after sliders for the client&rsquo;s own job photos. Drag the handle, or focus it and use the arrow keys.</p>
+        </div>
+
+        <div class="grid grid--3 reveal-group">
+          <!-- Before/after slider. Replace each .ba-placeholder with an <img> of the same 4:3 shape
+               (same spot, same framing, before and after) and move the aria-label into alt. -->
+          <figure class="ba reveal">
+            <div class="ba-frame">
+              <div class="ba-layer ba-layer--before">
+                <div class="ba-placeholder ba-placeholder--before" role="img" aria-label="Placeholder for the before photo of an overgrown lawn"></div>
+              </div>
+              <div class="ba-layer ba-layer--after">
+                <div class="ba-placeholder ba-placeholder--after" role="img" aria-label="Placeholder for the after photo of the same lawn, mowed and edged"></div>
+              </div>
+              <span class="ba-slot-note" aria-hidden="true"><svg focusable="false"><use href="#i-camera"/></svg>Your project photos here</span>
+              <span class="ba-label ba-label--before" aria-hidden="true">Before</span>
+              <span class="ba-label ba-label--after" aria-hidden="true">After</span>
+              <div class="ba-divider" aria-hidden="true"></div>
+              <div class="ba-handle" aria-hidden="true"><svg focusable="false"><use href="#i-arrows"/></svg></div>
+              <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison, overgrown lawn: how much of the before picture to show">
+            </div>
+            <figcaption>
+              <h3>Overgrown to striped</h3>
+              <p>First cut after a missed month, then onto weekly mowing.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="ba reveal">
+            <div class="ba-frame">
+              <div class="ba-layer ba-layer--before">
+                <div class="ba-placeholder ba-placeholder--before" role="img" aria-label="Placeholder for the before photo of a lawn covered in fallen leaves"></div>
+              </div>
+              <div class="ba-layer ba-layer--after">
+                <div class="ba-placeholder ba-placeholder--after" role="img" aria-label="Placeholder for the after photo of the same lawn, cleared of leaves"></div>
+              </div>
+              <span class="ba-slot-note" aria-hidden="true"><svg focusable="false"><use href="#i-camera"/></svg>Your project photos here</span>
+              <span class="ba-label ba-label--before" aria-hidden="true">Before</span>
+              <span class="ba-label ba-label--after" aria-hidden="true">After</span>
+              <div class="ba-divider" aria-hidden="true"></div>
+              <div class="ba-handle" aria-hidden="true"><svg focusable="false"><use href="#i-arrows"/></svg></div>
+              <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison, fall leaf cleanup: how much of the before picture to show">
+            </div>
+            <figcaption>
+              <h3>Fall leaf cleanup</h3>
+              <p>Twelve bags of leaves hauled away in one afternoon.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="ba reveal">
+            <div class="ba-frame">
+              <div class="ba-layer ba-layer--before">
+                <div class="ba-placeholder ba-placeholder--before" role="img" aria-label="Placeholder for the before photo of a weedy flower bed"></div>
+              </div>
+              <div class="ba-layer ba-layer--after">
+                <div class="ba-placeholder ba-placeholder--after" role="img" aria-label="Placeholder for the after photo of the same bed, weeded, edged and mulched"></div>
+              </div>
+              <span class="ba-slot-note" aria-hidden="true"><svg focusable="false"><use href="#i-camera"/></svg>Your project photos here</span>
+              <span class="ba-label ba-label--before" aria-hidden="true">Before</span>
+              <span class="ba-label ba-label--after" aria-hidden="true">After</span>
+              <div class="ba-divider" aria-hidden="true"></div>
+              <div class="ba-handle" aria-hidden="true"><svg focusable="false"><use href="#i-arrows"/></svg></div>
+              <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison, flower bed refresh: how much of the before picture to show">
+            </div>
+            <figcaption>
+              <h3>Bed refresh &amp; mulch</h3>
+              <p>Weeded, re-edged and topped with fresh hardwood mulch.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="section section--tint" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Reviews</p>
+          <h2 id="reviews-title">Neighbors notice the curb appeal.</h2>
+          <p class="lead">These are sample reviews written for this demo. A real site shows real customer reviews, with permission.</p>
+        </div>
+        <div class="reviews-layout">
+          <div class="rating-card reveal">
+            <div class="big" aria-hidden="true">4.9</div>
+            <div>
+              <div class="stars" role="img" aria-label="Rated 4.9 out of 5 (sample)">
+                <svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg>
+              </div>
+              <p><strong>Sample rating.</strong> Illustrative figure for this demo. A real site links to its Google reviews.</p>
+            </div>
+          </div>
+          <div class="grid grid--3 reveal-group">
+            <figure class="card review reveal">
+              <div class="review-top">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">
+                  <svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg>
+                </div>
+                <span class="review-tag">Sample review</span>
+              </div>
+              <blockquote><p>&ldquo;They text the night before, show up on time and the edges look sharp every single week. Easiest thing I have hired out.&rdquo;</p></blockquote>
+              <figcaption><span class="initials" aria-hidden="true">LM</span><div>Linda M.<span>Lenexa</span></div></figcaption>
+            </figure>
+            <figure class="card review reveal">
+              <div class="review-top">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">
+                  <svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg>
+                </div>
+                <span class="review-tag">Sample review</span>
+              </div>
+              <blockquote><p>&ldquo;Our fall cleanup was done in one afternoon and they hauled off every leaf. Fair price, quoted up front, no surprises.&rdquo;</p></blockquote>
+              <figcaption><span class="initials" aria-hidden="true">MT</span><div>Marcus T.<span>Overland Park</span></div></figcaption>
+            </figure>
+            <figure class="card review reveal">
+              <div class="review-top">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">
+                  <svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg aria-hidden="true" focusable="false"><use href="#i-star"/></svg>
+                </div>
+                <span class="review-tag">Sample review</span>
+              </div>
+              <blockquote><p>&ldquo;After aeration and overseeding our clay-soil lawn finally filled in. The owner explained exactly what he was doing and why.&rdquo;</p></blockquote>
+              <figcaption><span class="initials" aria-hidden="true">PS</span><div>Priya S.<span>Olathe</span></div></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICE AREA ================= -->
+    <section class="section" id="area" aria-labelledby="area-title">
+      <div class="container area-grid">
+        <div class="reveal">
+          <p class="eyebrow">Service area</p>
+          <h2 id="area-title">Proudly local to Johnson County.</h2>
+          <p class="lead">Based in Lenexa, we keep our routes tight so we are never rushing between jobs.</p>
+          <ul class="city-list">
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Lenexa</li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Overland Park</li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Olathe</li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Shawnee</li>
+          </ul>
+          <p>Just outside these cities? <a href="#quote">Ask anyway</a> &mdash; we often can.</p>
+        </div>
+        <div class="area-map reveal">
+          <svg viewBox="0 0 480 360" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">Service area map</title>
+            <desc id="map-desc">Simplified, not-to-scale map showing Shawnee to the north, Lenexa in the centre, Overland Park to the east and Olathe to the south.</desc>
+            <rect width="480" height="360" fill="#f1ede4"/>
+            <path d="M0 70 C120 90 220 40 480 80" stroke="#d6e1e6" stroke-width="14" fill="none"/>
+            <path d="M60 0 V360 M0 190 H480 M330 0 V360 M0 300 H480" stroke="#ffffff" stroke-width="7"/>
+            <path d="M175 0 C185 120 165 220 200 360" stroke="#ffffff" stroke-width="9" fill="none"/>
+            <path d="M120 60 L340 40 L400 150 L380 330 L110 330 L80 170Z" fill="#2b5d3f" fill-opacity="0.1" stroke="#2b5d3f" stroke-width="2" stroke-dasharray="6 6"/>
+            <g font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#11301f">
+              <circle cx="210" cy="90" r="7" fill="#11301f"/><text x="224" y="96">Shawnee</text>
+              <circle cx="180" cy="175" r="11" fill="#d9b25c" stroke="#11301f" stroke-width="3"/><text x="72" y="210">Lenexa (home base)</text>
+              <circle cx="320" cy="200" r="7" fill="#11301f"/><text x="300" y="230">Overland Park</text>
+              <circle cx="220" cy="285" r="7" fill="#11301f"/><text x="236" y="291">Olathe</text>
+            </g>
+            <text x="464" y="348" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#55605a">Map not to scale</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section section--white" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-photo reveal">
+          <!-- Owner photo slot (1:1 on phones, 4:5 on desktop). Replace the placeholder <div> with the owner's photo
+               (an <img> with alt text) and delete the .photo-tag. Never a stock face. -->
+          <div class="photo-slot">
+            <div class="photo-placeholder" role="img" aria-label="Placeholder for a photo of the owner, Jordan">
+              <svg aria-hidden="true" focusable="false"><use href="#i-camera"/></svg>
+              <span>Owner photo</span>
+            </div>
+            <span class="photo-tag">Photo slot</span>
+          </div>
+          <div class="about-badge"><strong>7 yrs</strong>mowing Lenexa</div>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">About the owner</p>
+          <h2 id="about-title">Hi, I&rsquo;m Jordan.</h2>
+          <p class="lead">I grew up mowing lawns on my street in Lenexa, and I still run every crew myself.</p>
+          <p>Maple &amp; Main started with one mower and a borrowed trailer. Today we care for yards across Johnson County, but the promise is the same: show up on time, do the job right, and treat your property like our own. When you call, you talk to me.</p>
+          <ul class="check-list">
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Fully insured, background-checked crew</li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Quiet, well-maintained equipment</li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Happy-with-it guarantee: if something is missed, we come back free</li>
+          </ul>
+          <p class="signature">&mdash; Jordan P., owner</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--tint" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions we hear a lot.</h2>
+          <p class="lead">Something else on your mind? Call or text <a href="tel:+19135550142">(913) 555-0142</a>.</p>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Do I need to sign a contract?</summary>
+            <div><p>No. Mowing is week to week, and you can pause or cancel any time with a quick text or call.</p></div>
+          </details>
+          <details>
+            <summary>Do I need to be home for the quote or the work?</summary>
+            <div><p>No. Just make sure gates are unlocked and pets are inside. We send a text when we arrive and when we are done.</p></div>
+          </details>
+          <details>
+            <summary>What happens if it rains on my mowing day?</summary>
+            <div><p>We move you to the next dry day, usually within 24 to 48 hours, and let you know by text.</p></div>
+          </details>
+          <details>
+            <summary>How do I pay?</summary>
+            <div><p>We send an invoice after each visit. Pay online by card or bank transfer, or set up autopay.</p></div>
+          </details>
+          <details>
+            <summary>When is the best time to aerate in Kansas?</summary>
+            <div><p>Early fall (late August to early October) is ideal for the cool-season grasses common here, like tall fescue. Spring works too.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= QUOTE FORM ================= -->
+    <section class="section section--dark on-dark" id="quote" aria-labelledby="quote-title">
+      <div class="container quote-grid">
+        <div class="reveal">
+          <p class="eyebrow">Free quote</p>
+          <h2 id="quote-title">Get your free quote today.</h2>
+          <p class="lead">Tell us a little about your yard and we will get back to you within one business day. Prefer to talk? Give us a call.</p>
+          <ul class="contact-list">
+            <li><span class="ic"><svg aria-hidden="true" focusable="false"><use href="#i-phone"/></svg></span><span>Call or text<br><a href="tel:+19135550142">(913) 555-0142</a></span></li>
+            <li><span class="ic"><svg aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></span><span>Email<br><a href="mailto:hello@example.com">hello@example.com</a></span></li>
+            <li><span class="ic"><svg aria-hidden="true" focusable="false"><use href="#i-clock"/></svg></span><span>Mon&ndash;Fri 7am&ndash;6pm<br>Sat 8am&ndash;2pm</span></li>
+          </ul>
+        </div>
+
+        <div class="card form-card reveal">
+          <h3>Request a quote</h3>
+          <!-- DEMO: data-demo="true" stops the form sending anything. Delete that attribute for a real client (see README). -->
+          <form id="quote-form" class="quote-form" name="quote" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company-website" data-demo="true">
+            <input type="hidden" name="form-name" value="quote">
+            <p class="hp-field">
+              <label>Leave this empty: <input name="company-website" tabindex="-1" autocomplete="off"></label>
+            </p>
+
+            <p class="hint">Fields marked <span class="req" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+            <div class="form-row form-row--2">
+              <div class="field">
+                <label for="q-name">Your name <span class="req" aria-hidden="true">*</span></label>
+                <input id="q-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="q-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="q-phone-hint">
+                <p class="hint" id="q-phone-hint">We call or text back, never spam.</p>
+              </div>
+            </div>
+
+            <div class="form-row form-row--2">
+              <div class="field">
+                <label for="q-email">Email</label>
+                <input id="q-email" name="email" type="email" autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="q-city">City <span class="req" aria-hidden="true">*</span></label>
+                <select id="q-city" name="city" required>
+                  <option value="">Choose your city</option>
+                  <option>Lenexa</option>
+                  <option>Overland Park</option>
+                  <option>Olathe</option>
+                  <option>Shawnee</option>
+                  <option>Somewhere else nearby</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="q-address">Street address</label>
+              <input id="q-address" name="address" type="text" autocomplete="street-address" aria-describedby="q-address-hint">
+              <p class="hint" id="q-address-hint">Helps us look at your yard and quote faster.</p>
+            </div>
+
+            <fieldset class="field">
+              <legend>What do you need?</legend>
+              <div class="checks">
+                <label class="check"><input type="checkbox" name="services" value="Mowing"> Mowing</label>
+                <label class="check"><input type="checkbox" name="services" value="Spring or fall cleanup"> Spring or fall cleanup</label>
+                <label class="check"><input type="checkbox" name="services" value="Aeration and overseeding"> Aeration &amp; overseeding</label>
+                <label class="check"><input type="checkbox" name="services" value="Leaf removal"> Leaf removal</label>
+                <label class="check"><input type="checkbox" name="services" value="Hedge and shrub trimming"> Hedge &amp; shrub trimming</label>
+                <label class="check"><input type="checkbox" name="services" value="Mulch and beds"> Mulch &amp; beds</label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="q-message">Anything else we should know?</label>
+              <textarea id="q-message" name="message" rows="4"></textarea>
+            </div>
+
+            <button class="btn btn--dark btn--lg" type="submit">Request my free quote</button>
+
+            <div id="form-status" class="form-status" role="status" tabindex="-1" hidden>
+              <h3>Thanks! This is a demo form.</h3>
+              <p>On a real site your request would go straight to the owner&rsquo;s inbox. Nothing was sent or stored.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Maple &amp; Main Lawn Care</p>
+          <p>Lawn mowing, yard cleanups and seasonal care for Lenexa, Overland Park, Olathe and Shawnee, Kansas.</p>
+          <p><a href="tel:+19135550142">(913) 555-0142</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <dl class="hours">
+            <dt>Mon&ndash;Fri</dt><dd>7:00am &ndash; 6:00pm</dd>
+            <dt>Saturday</dt><dd>8:00am &ndash; 2:00pm</dd>
+            <dt>Sunday</dt><dd>Closed</dd>
+          </dl>
+        </div>
+        <div>
+          <h2>Quick links</h2>
+          <ul class="footer-list">
+            <li><a href="#services">Services &amp; prices</a></li>
+            <li><a href="#area">Service area</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#quote">Free quote</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Maple &amp; Main Lawn Care. A fictional business for demonstration only.</p>
+        <p>Website by Adam</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky tap-to-call bar (below 1000px). js/main.js hides it while the hero buttons are on screen;
+       without JavaScript it simply stays visible. -->
+  <nav class="call-bar on-dark" aria-label="Quick contact">
+    <a class="btn btn--primary" href="tel:+19135550142" aria-label="Call now, (913) 555-0142">
+      <svg aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+      Call now
+    </a>
+    <a class="btn btn--ghost" href="#quote">Free quote</a>
+  </nav>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
